@@ -1,0 +1,49 @@
+:root {
+    --bg-color: #f8f9fa;
+    --text-color: #2d3436;
+    --nav-bg: #ffffff;
+    --border-color: #edf2f7;
+    --primary: #ff4757; 
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #f5f6fa;
+    --nav-bg: #1e1e1e;
+    --border-color: #333333;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; padding: 0; overflow: hidden; font-family: Arial, sans-serif; }
+
+body {
+    margin: 0 auto;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+header { display: flex; align-items: center; padding: 0 15px; height: 60px; background: var(--nav-bg); border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 1000; }
+#back-btn { background: none; border: none; font-size: 20px; color: var(--primary); cursor: pointer; margin-right: 10px; }
+#page-title { font-size: 1.3rem; margin: 0; }
+
+#app-content { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 15px; }
+
+#bottom-nav { position: sticky; bottom: 0; height: 65px; background: var(--nav-bg); border-top: 1px solid var(--border-color); display: flex; z-index: 2000; padding-bottom: env(safe-area-inset-bottom); }
+#bottom-nav button { flex: 1; background: none; border: none; color: #a4b0be; font-weight: bold; font-size: 12px; cursor: pointer; }
+#bottom-nav button.active { color: var(--primary); }
+
+.promo-slider { display: flex; overflow-x: auto; gap: 12px; padding-bottom: 10px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.promo-slider::-webkit-scrollbar { display: none; }
+.promo-item { flex: 0 0 calc(100% - 30px); scroll-snap-align: center; border-radius: 12px; padding: 20px; color: white; min-height: 120px; }
+.bg-1 { background: #ff4757; } .bg-2 { background: #ffa502; } .bg-3 { background: #2ed573; } .bg-4 { background: #1e90ff; }
+
+.card { background: var(--nav-bg); border-radius: 12px; box-shadow: var(--shadow); margin-bottom: 15px; overflow: hidden; border: 1px solid var(--border-color); }
+.cat-btn { padding: 8px 16px; border-radius: 20px; border: 1px solid var(--border-color); background: var(--nav-bg); color: var(--text-color); white-space: nowrap; cursor: pointer; }
+.cat-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+.fav-btn { position: absolute; top: 10px; right: 10px; background: white; border: none; border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: var(--shadow); font-size: 16px; }

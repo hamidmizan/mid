@@ -1,0 +1,10 @@
+{
+    "name": "FoodGo",
+    "short_name": "FoodGo",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#ff4757",
+    "description": "Platform pemesanan makanan secara daring",
+    "icons": []
+}
